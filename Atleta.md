@@ -6,19 +6,19 @@ Variables: String sexo, String nombre, String dni, String apellidos, String esta
 ***
 Constructores:
 
--Atleta(String dni, String nombre, String apellidos, String sexo, LocalDate fechaDeNacimiento,
-			String fk_carrera, LocalDate fecha_inscripcion, String estado, String tiempo, String dorsal)
+**-Atleta(String dni, String nombre, String apellidos, String sexo, LocalDate fechaDeNacimiento,
+			String fk_carrera, LocalDate fecha_inscripcion, String estado, String tiempo, String dorsal)**
 
 (recibe las fechas en tipo Local Date)
 
--Atleta(String dni, String nombre, String apellidos, String sexo, String fechaDeNacimiento,
-			String fk_carrera, String fecha_inscripcion, String estado, String tiempo, String dorsal)
+**-Atleta(String dni, String nombre, String apellidos, String sexo, String fechaDeNacimiento,
+			String fk_carrera, String fecha_inscripcion, String estado, String tiempo, String dorsal)**
 
 (Recibe las fechas en tipo String)
 ***
 Métodos:
 
--void imprimirResguardo() throws IOException
+**-void imprimirResguardo() throws IOException**
 
 (Crea un fichero con los datos de la inscripcion. Nombre del fichero: "Resguardo 'dni' 'nombre carrera'.txt")
 ***
