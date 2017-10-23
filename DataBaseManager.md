@@ -6,6 +6,7 @@ Clase DataBaseManager:
 ***
 Variables: String CONNECTION_STRING, String PASSWORD, String USERNAME (variables para la conexión a la BD)
 
+***
 Constructores: no tiene constructores ya que se trata de una clase estática.
 
 ***
