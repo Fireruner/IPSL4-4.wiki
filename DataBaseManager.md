@@ -85,6 +85,10 @@ DNI, FK_CARRERA.)
 
 (Devuelve una lista de atletas que no han pagado para una carrera indicada por parámetro)
 
+**String comprobarAtletaPagado(String dni, String carrera) throws SQLException
+
+(Devuelve el string pagado si el corredor de cierto dni en cierta carrera pasados por parametro ha pagado)
+
 ***
 Descripción: clase para el manejo de la base de datos de la aplicación. 
 
