@@ -81,6 +81,9 @@ DNI, FK_CARRERA.)
 
 (Asigna un dorsal a un corredor en una carrera.)
 
+-ArrayList<String[]> getAtletasSinPagarCarrera(String carrera) throws SQLException
+
+(Devuelve una lista de atletas que no han pagado para una carrera indicada por parámetro)
 
 ***
 Descripción: clase para el manejo de la base de datos de la aplicación. 
