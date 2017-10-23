@@ -1,6 +1,6 @@
 
 ***
-#Clase DataBaseManager:
+# Clase DataBaseManager:
 
 
 ***
