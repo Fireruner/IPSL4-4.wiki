@@ -1,9 +1,14 @@
+
+***
 Clase DataBaseManager:
 
+
+***
 Variables: String CONNECTION_STRING, String PASSWORD, String USERNAME (variables para la conexión a la BD)
 
 Constructores: no tiene constructores ya que se trata de una clase estática.
 
+***
 Métodos:
 
 -Connection getConnection() throws SQLException
@@ -75,5 +80,7 @@ DNI, FK_CARRERA.)
 
 (Asigna un dorsal a un corredor en una carrera.)
 
+
+***
 Descripción: clase para el manejo de la base de datos de la aplicación. 
 
